@@ -9,13 +9,16 @@ Międzyagentowe skille i integracje wspierające planowanie oraz realizację zad
 | Platforma | Status | Pliki |
 | --- | --- | --- |
 | OpenCode | Dostępna | [`opencode/`](./opencode/) |
-| Codex | Planowana | [`codex/README.pl.md`](./codex/README.pl.md) |
+| Codex | Dostępny | [`codex/`](./codex/) |
+| Claude Code | Dostępny | [`claude-code/`](./claude-code/) |
 
-Workflow współpracuje ze skillami kształtującymi styl odpowiedzi, takimi jak tryb ADHD. Komendy i integracje interfejsu specyficzne dla platformy znajdują się w jej folderze.
+Workflow współpracuje ze skillami kształtującymi styl odpowiedzi, takimi jak tryb ADHD. Instrukcje i integracje specyficzne dla platformy znajdują się w jej folderze; README opisuje dostępne przełączniki.
 
-## Szybki start dla OpenCode
+## Szybki start
 
-Instrukcje instalacji i listę komend znajdziesz w [`opencode/README.pl.md`](./opencode/README.pl.md). Przykładowe uruchomienie:
+Wybierz instrukcję dla swojej platformy: [OpenCode](./opencode/README.pl.md), [Codex](./codex/README.pl.md) lub [Claude Code](./claude-code/README.pl.md).
+
+Dla OpenCode możesz zacząć od:
 
 ```text
 /dev-workflow Dodaj paginację do wyszukiwania klientów bez zmiany obecnego formatu odpowiedzi.
@@ -25,7 +28,7 @@ Skill analizuje projekt, zadaje pytania o istotne niejasności, tworzy uporządk
 
 ## Instalacja z pomocą agenta
 
-Możesz przekazać agentowi programistycznemu link do tego repozytorium albo jego lokalną kopię i poprosić go o instalację wersji dla wybranej platformy. Dla OpenCode poproś agenta, aby przeczytał [`opencode/README.pl.md`](./opencode/README.pl.md), zainstalował skill, plugin i opcjonalną kontrolkę boczną oraz zachował istniejącą konfigurację. Prywatne repozytorium wymaga dostępu do GitHuba; alternatywnie przekaż agentowi lokalny klon.
+Możesz przekazać agentowi programistycznemu link do tego repozytorium albo jego lokalną kopię i poprosić go o instalację wersji dla wybranej platformy. Poproś, aby przeczytał odpowiednie README i zachował istniejącą konfigurację. Prywatne repozytorium wymaga dostępu do GitHuba; alternatywnie przekaż agentowi lokalny klon.
 
 ## Dodawanie kolejnej platformy
 

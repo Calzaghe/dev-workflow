@@ -31,6 +31,10 @@ You can provide a coding agent with the URL of this repository or a local clone 
 
 6. Merge the entries with existing arrays instead of replacing existing plugins. Restart OpenCode.
 
+## Platform-specific controls
+
+OpenCode includes `/dev-workflow`, `/dev-workflow-stop`, `/allow-all`, `/allow-all-off`, `/changes-table-on`, and `/changes-table-off`, plus a sidebar indicator. The allow-all toggle auto-approves permission requests surfaced to OpenCode for the current session, including shell commands, edits, and network operations. It defaults OFF and is not a permanent permission setting. This toggle is specific to the OpenCode plugin; Codex and Claude Code retain their native approval controls.
+
 ## Use
 
 ```text
@@ -43,12 +47,12 @@ Controls:
 | --- | --- | --- |
 | `/dev-workflow [task]` | OFF | Start planning; can include task text. |
 | `/dev-workflow-stop` | — | Stop workflow and turn off allow-all. |
-| `/allow-all` | OFF | Automatically approve all permission requests in this session. |
+| `/allow-all` | OFF | Automatically approves permission requests surfaced to OpenCode in this session. |
 | `/allow-all-off` | — | Return to normal permission prompts. |
 | `/changes-table-on` | OFF | Show changed-file tables in progress/final summaries. |
 | `/changes-table-off` | — | Hide those optional tables. |
 
-The sidebar shows `DEV`, `ALL`, and `TABLE` as ON/OFF. Allow-all is session-only and includes shell commands, edits, and network operations. Use it only when you intend all permission-gated actions to proceed without individual prompts.
+The sidebar shows `DEV`, `ALL`, and `TABLE` as ON/OFF. Allow-all is session-only and includes shell commands, edits, and network operations surfaced to OpenCode's permission hook. Use it only when you intend those permission-gated actions to proceed without individual prompts.
 
 ## Workflow
 

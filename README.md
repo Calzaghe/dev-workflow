@@ -9,13 +9,16 @@ Cross-agent development workflow skills and integrations.
 | Platform | Status | Files |
 | --- | --- | --- |
 | OpenCode | Available | [`opencode/`](./opencode/) |
-| Codex | Planned | [`codex/README.md`](./codex/README.md) |
+| Codex | Available | [`codex/`](./codex/) |
+| Claude Code | Available | [`claude-code/`](./claude-code/) |
 
-The workflow is designed to work alongside response-style skills such as ADHD mode. Platform-specific commands and UI integrations live in their own folders; the planning contract is documented in each platform's skill.
+The workflow is designed to work alongside response-style skills such as ADHD mode. Platform-specific skill instructions and integrations live in their own folders; each platform README documents the supported controls.
 
-## OpenCode quick start
+## Quick start
 
-See [`opencode/README.md`](./opencode/README.md) for install instructions and the session controls. The short version:
+Choose your platform's installation guide: [OpenCode](./opencode/README.md), [Codex](./codex/README.md), or [Claude Code](./claude-code/README.md).
+
+For OpenCode, start with:
 
 ```text
 /dev-workflow Add pagination to customer search without breaking the existing response shape.
@@ -25,7 +28,7 @@ The skill inspects the project, asks focused questions if needed, writes an orde
 
 ## Install with an agent
 
-You can give your coding agent this repository URL or a local clone and ask it to install the version for your platform. For OpenCode, ask the agent to read [`opencode/README.md`](./opencode/README.md), install the skill, runtime plugin, and optional sidebar plugin, and preserve existing configuration. The agent needs access to the repository; for this private repo, authenticate to GitHub first or provide a local clone.
+You can give your coding agent this repository URL or a local clone and ask it to install the version for your platform. Ask the agent to read the relevant platform README and preserve existing configuration. The agent needs access to this private repository; authenticate to GitHub first or provide a local clone.
 
 ## Contributing another platform
 

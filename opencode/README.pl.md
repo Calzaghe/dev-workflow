@@ -42,6 +42,10 @@ Jeśli agent nie ma dostępu do prywatnego repozytorium, przekaż mu lokalny klo
 
 6. Scal wpisy z istniejącymi tablicami, nie zastępuj pozostałych pluginów. Uruchom ponownie OpenCode.
 
+## Przełączniki specyficzne dla platformy
+
+Integracja OpenCode udostępnia `/dev-workflow`, `/dev-workflow-stop`, `/allow-all`, `/allow-all-off`, `/changes-table-on` i `/changes-table-off` oraz wskaźnik w panelu bocznym. Przełącznik allow-all automatycznie zatwierdza w bieżącej sesji prośby o uprawnienia obsługiwane przez OpenCode, w tym polecenia powłoki, edycje i operacje sieciowe. Domyślnie jest wyłączony i nie zapisuje trwałej reguły uprawnień. Ten przełącznik działa tylko w pluginie OpenCode; Codex i Claude Code zachowują własne mechanizmy zatwierdzania.
+
 ## Użycie i komendy
 
 ```text
@@ -52,12 +56,12 @@ Jeśli agent nie ma dostępu do prywatnego repozytorium, przekaż mu lokalny klo
 | --- | --- | --- |
 | `/dev-workflow [zadanie]` | OFF | Rozpoczyna planowanie; może przyjąć opis zadania. |
 | `/dev-workflow-stop` | — | Wyłącza workflow i przełącznik allow-all. |
-| `/allow-all` | OFF | Automatycznie zatwierdza wszystkie prośby o uprawnienia w tej sesji. |
+| `/allow-all` | OFF | Automatycznie zatwierdza prośby o uprawnienia obsługiwane przez OpenCode w tej sesji. |
 | `/allow-all-off` | — | Przywraca standardowe pytania o uprawnienia. |
 | `/changes-table-on` | OFF | Pokazuje tabele zmienionych plików w raportach i podsumowaniu. |
 | `/changes-table-off` | — | Ukrywa opcjonalne tabele zmian. |
 
-Panel boczny pokazuje `DEV`, `ALL` i `TABLE` ze stanem ON/OFF. `allow-all` działa tylko w bieżącej sesji i obejmuje m.in. polecenia powłoki, edycję plików oraz operacje sieciowe. Włączaj go tylko wtedy, gdy chcesz automatycznie zatwierdzać wszystkie kontrolowane przez OpenCode prośby o uprawnienia.
+Panel boczny pokazuje `DEV`, `ALL` i `TABLE` ze stanem ON/OFF. `allow-all` działa tylko w bieżącej sesji i obejmuje m.in. polecenia powłoki, edycję plików oraz operacje sieciowe obsługiwane przez hook uprawnień OpenCode. Włączaj go tylko wtedy, gdy chcesz automatycznie zatwierdzać te prośby bez osobnego potwierdzenia.
 
 ## Przebieg pracy
 
