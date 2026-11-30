@@ -1,5 +1,7 @@
 # `dev-workflow` — user guide
 
+**Languages:** [English](./README.md) | [Polski](./README.pl.md)
+
 `dev-workflow` is a session-scoped planning and implementation workflow for Jira tickets, bug reports, feature requests, and other software tasks. It inspects the repository, asks only material unanswered questions, writes an ordered and verifiable TODO, waits for approval, then implements and verifies the approved scope.
 
 The skill is global in this OpenCode configuration. Its behavioral source of truth is [`SKILL.md`](./SKILL.md). The OpenCode plugin exposes session commands, permission controls, and a sidebar status indicator.

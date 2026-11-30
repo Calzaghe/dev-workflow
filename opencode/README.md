@@ -1,6 +1,12 @@
 # Dev Workflow for OpenCode
 
+**Languages:** [English](./README.md) | [Polski](./README.pl.md)
+
 This package contains the global `dev-workflow` skill, an OpenCode plugin for session controls and permission toggles, and a TUI sidebar status plugin.
+
+## Install with an agent
+
+You can provide a coding agent with the URL of this repository or a local clone and ask it to install the OpenCode version. Ask it to read this guide, install the skill, runtime plugin, and sidebar plugin, merge the plugin entries into the existing configuration, validate the result, and preserve all current settings. The repo is private, so the agent needs authenticated GitHub access or a local clone. Restart OpenCode after installation.
 
 ## Install
 

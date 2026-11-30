@@ -1,5 +1,7 @@
 # Dev Workflow
 
+**Languages:** [English](./README.md) | [Polski](./README.pl.md)
+
 Cross-agent development workflow skills and integrations.
 
 ## Available platforms
@@ -20,6 +22,10 @@ See [`opencode/README.md`](./opencode/README.md) for install instructions and th
 ```
 
 The skill inspects the project, asks focused questions if needed, writes an ordered TODO, and waits for approval before editing.
+
+## Install with an agent
+
+You can give your coding agent this repository URL or a local clone and ask it to install the version for your platform. For OpenCode, ask the agent to read [`opencode/README.md`](./opencode/README.md), install the skill, runtime plugin, and optional sidebar plugin, and preserve existing configuration. The agent needs access to the repository; for this private repo, authenticate to GitHub first or provide a local clone.
 
 ## Contributing another platform
 

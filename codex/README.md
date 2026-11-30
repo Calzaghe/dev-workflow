@@ -1,5 +1,7 @@
 # Dev Workflow for Codex
 
+**Languages:** [English](./README.md) | [Polski](./README.pl.md)
+
 **Status: planned.** This folder reserves a platform-specific home for a Codex-compatible version of the `dev-workflow` skill.
 
 The OpenCode package is not assumed to work unchanged in Codex: Codex has its own skill discovery, command, permission, and UI conventions. A future implementation should add the native skill format, installation steps, examples, and verification guidance here while preserving the shared planning contract:
